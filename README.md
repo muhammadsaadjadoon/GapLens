@@ -18,9 +18,7 @@
 
 [Overview](#overview) · [Product tour](#product-tour) · [How it works](#how-it-works) · [Case study](#case-study) · [Quick start](#quick-start) · [Tests](#tests)
 
-<img src="docs/screenshots/readme-studies.png" alt="GapLens studies page with a study card over a table of cells" width="100%">
-
-**Your studies:** every table you checked, with its gap rate and the question it asks.
+<img src="docs/screenshots/readme-feature.png" alt="GapLens: find out why your data is missing" width="100%">
 
 </div>
 
