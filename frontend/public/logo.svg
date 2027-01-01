@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GapLens">
+  <defs>
+    <linearGradient id="r" x1="10" y1="8" x2="48" y2="54" gradientUnits="userSpaceOnUse"><stop stop-color="#7CF0CD"/><stop offset="1" stop-color="#14957A"/></linearGradient>
+    <linearGradient id="t" x1="28" y1="24" x2="50" y2="36" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE3A0"/><stop offset="1" stop-color="#F0A322"/></linearGradient>
+  </defs>
+  <path d="M42.2 13.1A20.5 20.5 0 1 0 47.5 36.6" fill="none" stroke="url(#r)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M43.4 44.9 56 57.5" stroke="url(#r)" stroke-width="9" stroke-linecap="round"/>
+  <rect x="28.5" y="22.5" width="23" height="11" rx="3.6" fill="url(#t)"/>
+</svg>
